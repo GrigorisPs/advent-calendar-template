@@ -1,5 +1,5 @@
 // Site content. This is the only file (plus photos/) that changes per recipient.
-// Everything here is SAMPLE content for an imaginary couple.
+// Everything here is SAMPLE content: replace every "Insert …" placeholder and the sample texts.
 //
 // Photos go in the photos/ folder and are referenced as "photos/<file>" (jpg, png or svg).
 // Day types: photo, reason, coupon, quiz, song, letter (day 25 only).
@@ -9,19 +9,19 @@
 // Preview every day locally by opening index.html#preview (unlocks all doors).
 
 window.SITE = {
-  name: 'Ελένη', // recipient
-  from: 'Νίκος', // giver: signs the letter and appears in the footer
+  name: 'Insert name', // recipient
+  from: 'Insert your name', // giver: signs the letter and appears in the footer
   year: 2026, // doors unlock on 1–25 December of this year
   together: '2023-09-01', // anniversary (YYYY-MM-DD), drives the "days together" counters
-  heroNote: 'Μαζί από την 1η Σεπτεμβρίου 2023',
+  heroNote: 'Insert a short note, e.g. “Together since …”',
 
   song: {
     // Background song, starts when she taps "Άνοιξέ το".
     // Paste ONE link. YouTube plays the full song for everyone;
     // Spotify plays it in full only if she is logged in (30s preview otherwise).
     // With no link, the player shows search links instead.
-    title: 'Τίτλος τραγουδιού',
-    artist: 'Καλλιτέχνης',
+    title: 'Insert song title',
+    artist: 'Insert artist',
     youtube: '',
     spotify: '',
   },
@@ -108,7 +108,7 @@ window.SITE = {
       type: 'quiz',
       title: 'Κουίζ!',
       question: 'Ποιο είναι το τραγούδι μας;',
-      options: ['Τραγούδι Α', 'Τίτλος τραγουδιού', 'Τραγούδι Β'],
+      options: ['Insert wrong answer', 'Insert song title', 'Insert wrong answer'],
       answer: 1,
       reveal: 'Σωστά 🎶 Πάτα το ♪ κάτω δεξιά για να το ακούσεις.',
     },

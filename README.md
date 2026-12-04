@@ -2,7 +2,7 @@
 
 A private, mobile-first gift page for December: one door opens per day from 1 to 24 December (photo memory, reason, coupon, quiz or song), and a letter opens on the 25th. A splash screen starts the background song when the recipient taps it. Static site, no build step, no dependencies.
 
-Everything in `public/content.js` and `public/photos/` is **sample content** for an imaginary couple. The rest is the real code.
+Everything in `public/content.js` and `public/photos/` is **sample content**: names and the song are "Insert …" placeholders, texts are examples and photos are placeholders. The rest is the real code.
 
 For the full picture (features, hosting, access control, gotchas and what it takes to white-label it), read [docs/white-label-handoff.md](docs/white-label-handoff.md).
 
