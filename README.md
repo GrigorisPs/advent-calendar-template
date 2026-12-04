@@ -74,6 +74,27 @@ Section 4 of the [handoff doc](docs/white-label-handoff.md) has more detail and 
 2. **Push the branch and open a pull request** into `main`. Describe what changed and how you checked it.
 3. **Review.** The maintainer reviews it, and once approved it is merged.
 
+### Preview your branch online (optional)
+
+To share a live link of your branch, for example in the pull request, deploy it to **your own free Cloudflare account**. The maintainer's account is not involved. The sample content is fictional, so these previews need no access lock.
+
+You need [Node.js](https://nodejs.org) 22.12 or later.
+
+```bash
+# once: sign in to your own Cloudflare account (opens the browser)
+npx wrangler login
+
+# from the repo root, with your branch checked out:
+npx wrangler deploy --name advent-<short-name>
+#   e.g. --name advent-english    (letters, digits and dashes only)
+```
+
+- **Link.** Wrangler prints a link like `https://advent-english.<your-subdomain>.workers.dev`. Paste it into the pull request.
+- **Updates.** Run the same command again after new commits to update that preview.
+- **One Worker per change.** Use a different `--name` for each change, so previews don't overwrite each other.
+- **Cleanup.** After the pull request is merged or closed, delete the preview with `npx wrangler delete advent-english`.
+- **Real photos.** Never deploy a preview with real photos: it is public.
+
 Rules:
 - **Code changes** go in `app.js`, `style.css` and `index.html`. Keep them generic: no names, dates or texts of a real person.
 - **Sample content** in `content.js` and `photos/` must stay fictional. **Never commit real photos here**: this repository is public.
