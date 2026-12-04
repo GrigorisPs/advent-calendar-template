@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Καλά Χριστούγεννα 🎄</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎄</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <div class="splash" id="splash">
+    <div class="splash-gift" aria-hidden="true">🎁</div>
+    <p class="eyebrow">Ένα δώρο για</p>
+    <p class="splash-name" id="splashName"></p>
+    <button class="splash-btn" id="splashBtn" type="button">Άνοιξέ το</button>
+    <p class="splash-note">με ήχο 🔊</p>
+  </div>
+
+  <header class="hero">
+    <p class="eyebrow">Καλά Χριστούγεννα</p>
+    <h1 class="name" id="heroName"></h1>
+    <p class="lead">Ένα μικρό δώρο που ανοίγει λίγο-λίγο, κάθε μέρα, μέχρι τα Χριστούγεννα.</p>
+    <div class="stats" id="stats"></div>
+    <p class="hero-note" id="heroNote"></p>
+    <a class="scroll-cue" href="#calendar">Άνοιξε το σημερινό κουτάκι ↓</a>
+  </header>
+
+  <main>
+    <section class="tree-section">
+      <div class="tree-wrap">
+        <svg id="tree" viewBox="0 0 300 360" role="img" aria-label="Χριστουγεννιάτικο δέντρο"></svg>
+      </div>
+      <div class="tree-text">
+        <h2>Το δέντρο μας</h2>
+        <p>Κάθε κουτάκι που ανοίγεις κρεμάει ένα στολίδι. Μέχρι τα Χριστούγεννα θα είναι γεμάτο, και το αστέρι ανάβει με το τελευταίο.</p>
+        <p class="tree-count" id="treeCount"></p>
+      </div>
+    </section>
+
+    <section class="calendar-section" id="calendar">
+      <h2>Ημερολόγιο Χριστουγέννων</h2>
+      <p class="section-sub">Ένα κουτάκι κάθε μέρα. Χωρίς ζαβολιές 😉</p>
+      <div class="grid" id="grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer" id="footer"></footer>
+
+  <button class="music-btn hint" id="musicBtn" type="button" aria-expanded="false" aria-controls="musicPanel" title="Το τραγούδι μας">♪</button>
+  <div class="music-panel" id="musicPanel" hidden></div>
+
+  <dialog class="modal" id="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="Κλείσιμο">×</button>
+    <div class="modal-body" id="modalBody"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

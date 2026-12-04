@@ -1,0 +1,9 @@
+// Static site served by Cloudflare Workers (assets only, no Worker script).
+// `name` must match the Worker's name in the Cloudflare dashboard.
+{
+  "name": "advent-calendar-template",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public"
+  }
+}
